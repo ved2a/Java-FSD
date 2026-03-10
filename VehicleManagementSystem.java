@@ -20,6 +20,7 @@ public void setSpeed(int speed) {
     this.speed = speed;
 }
 
+
 abstract void start();
 
 // Method Overloading (Compile-time Polymorphism)
